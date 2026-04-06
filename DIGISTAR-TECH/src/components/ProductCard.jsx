@@ -1,9 +1,10 @@
+import '../styles/ProductCard.css'
 function ProductCard({image, name, price, product, addToCart}){
   return(
-    <div>
+    <div className="product-card">
       <img src={image} alt={name}/>
-      <h3>{name}</h3>
-      <h4>{price}</h4>
+      <p><strong>{name}</strong></p>     
+      <p><i>Kes.{price}</i></p>
 
       <button onClick={() => addToCart(product)}>Add to Cart</button>
     </div>
