@@ -1,16 +1,73 @@
-# React + Vite
+# DigiStar Tech Solutions
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple e-commerce web application built with React as part of the McTaba Labs Week 8 project.
 
-Currently, two official plugins are available:
+## Built With
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React
+- React Router
+- CSS (Flexbox + Grid)
+- Vite
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Browse a product catalogue
+- Add products to cart
+- Quantity increases automatically when the same product is added twice
+- Cart total calculated using `reduce()`
+- Empty cart state message
+- Responsive layout
+- Fixed navigation bar with routing between pages
 
-## Expanding the ESLint configuration
+## Pages
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Page | Route | Description |
+|---|---|---|
+| Home | `/` | Landing page with a call to action |
+| Products | `/products` | Product grid with Add to Cart |
+| Cart | `/cart` | Cart items, quantities and total |
+
+## Components
+
+- `Navbar` — fixed navigation with links to all pages
+- `ProductCard` — displays a single product with image, name, price and Add to Cart button
+- `CartItem` — displays a single cart item
+
+## Project Structure
+
+```
+src/
+├── components/
+│   ├── Navbar.jsx
+│   └── ProductCard.jsx   
+├── pages/
+│   ├── Home.jsx
+│   ├── Products.jsx
+│   └── Cart.jsx
+├── data/
+│   └── products.js
+├── styles/
+│   ├── ....
+├── App.jsx
+└── main.jsx
+```
+
+## React Concepts Used
+
+- Functional components
+- Props and parent-to-child data flow
+- `useState` for cart management
+- `useNavigate` for programmatic navigation
+- Conditional rendering
+- Array methods — `map()`, `find()`, `reduce()`
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+## Live Demo
+
+[GitHub Repository](https://github.com/bennah995/DIGISTAR-TTECH-SOLUTIONS/tree/main/DIGISTAR-TECH)
